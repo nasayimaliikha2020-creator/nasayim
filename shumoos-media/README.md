@@ -15,3 +15,4 @@
 | `design/` | مصدر التصاميم (`content.mjs` للنصوص، `render.mjs` للتوليد) |
 | [04-account-setup.md](04-account-setup.md) | خطوات إنشاء حسابات يوتيوب وفيسبوك وإنستغرام وقائمة التحقق |
 | [05-tools-and-integrations.md](05-tools-and-integrations.md) | الأدوات والموصلات والإضافات المفيدة للإدارة والترويج والتحليل |
+| [06-publishing-plan.md](06-publishing-plan.md) | جرد مواد التدشين وجدول النشر ومسودات الكابشن |
