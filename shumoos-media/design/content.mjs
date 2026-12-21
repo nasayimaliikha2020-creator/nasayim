@@ -11,7 +11,7 @@ export const pillars = [
 export const content = {
   name: { ar: 'مظلة الشموس', en: 'Al-Shumoos Umbrella' },
   tagline: { ar: 'نورٌ يمتدّ… وأثرٌ يبقى', en: 'A light that reaches further, an impact that lasts' },
-  academy: { ar: 'أكاديمية الأخلاء التربوية للتعليم المتميز', en: 'Al-Akhilla Educational Academy for Distinguished Education' },
+  academy: { ar: 'أكاديمية الأخلاء للتعليم المتميز', en: 'Al-Akhilla Academy for Distinguished Education' },
   nasaem: { ar: 'جمعية نسائم الإخاء الخيرية', en: 'Nasaem Al-Ekhaa Charity Association' },
   welcome: {
     kicker: 'أهلًا بكم في الصفحة الرسمية',
